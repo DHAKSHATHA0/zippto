@@ -1,0 +1,13 @@
+sensitivity_test,lever,case,orders,net_revenue_inr,fixed_cost_inr,contribution_margin_inr,cm_per_order_inr,is_profitable
+Delivery Fee INR 30 (conservative),Delivery Fee Elasticity,conservative,26486.3,3424145.02,2060800.0,-358262.03,-13.53,False
+MOV INR 600 (conservative),MOV Retention & AOV Uplift,conservative,13204.4,1813005.03,2060800.0,-1106077.72,-83.77,False
+Delivery Fee INR 30 (base),Delivery Fee Elasticity,base,26759.3,3459445.48,2060800.0,-340710.09,-12.73,False
+MOV INR 600 (base),MOV Retention & AOV Uplift,base,17018.9,2440586.25,2060800.0,-726444.85,-42.68,False
+Delivery Fee INR 30 (optimistic),Delivery Fee Elasticity,optimistic,27032.4,3494745.95,2060800.0,-323158.15,-11.95,False
+MOV INR 600 (optimistic),MOV Retention & AOV Uplift,optimistic,21127.0,3201540.25,2060800.0,-232512.15,-11.01,False
+Rider Cost INR 52 (conservative),Rider Cost per Order,conservative,29343.0,3253201.95,2060800.0,-538835.05,-18.36,False
+Rider Cost INR 48 (base),Rider Cost per Order,base,29343.0,3253201.95,2060800.0,-421463.05,-14.36,False
+Rider Cost INR 42 (optimistic),Rider Cost per Order,optimistic,29343.0,3253201.95,2060800.0,-245405.05,-8.36,False
+"Store Cost INR 2,500 (conservative)",Night Store Operating Cost,conservative,29343.0,3253201.95,2240000.0,-894093.05,-30.47,False
+"Store Cost INR 2,000 (base)",Night Store Operating Cost,base,29343.0,3253201.95,1792000.0,-446093.05,-15.2,False
+"Store Cost INR 1,500 (optimistic)",Night Store Operating Cost,optimistic,29343.0,3253201.95,1344000.0,1906.95,0.06,True

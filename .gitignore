@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & Environment
+.env
+
+# Large intermediate databases / caches (raw data is preserved; regenerate via run_etl.py)
+*.duckdb.wal
+data/processed/order_economics.csv
+data/processed/analytical_orders.csv
+data/processed/cleaned_orders.csv
+storage/*.db
+storage/tenant_data/
+.DS_Store
+Thumbs.db

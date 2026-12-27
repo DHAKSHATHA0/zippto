@@ -1,0 +1,36 @@
+cohort_type,week_offset,total_cohort_users,total_retained_users,weighted_retention_pct
+All Customers,1,36704,14897,40.59
+All Customers,2,35603,14517,40.77
+All Customers,3,34068,13890,40.77
+All Customers,4,32020,13447,42.0
+All Customers,5,28886,12491,43.24
+All Customers,6,24015,10573,44.03
+All Customers,7,15598,7222,46.3
+Night Orders Only,1,8793,2870,32.64
+Night Orders Only,2,8504,2728,32.08
+Night Orders Only,3,8098,2582,31.88
+Night Orders Only,4,7496,2359,31.47
+Night Orders Only,5,6626,2095,31.62
+Night Orders Only,6,5233,1673,31.97
+Night Orders Only,7,3191,1015,31.81
+Segment: Day-Only,1,27773,9910,35.68
+Segment: Day-Only,2,26725,9657,36.13
+Segment: Day-Only,3,25301,9160,36.2
+Segment: Day-Only,4,23481,8747,37.25
+Segment: Day-Only,5,20795,7941,38.19
+Segment: Day-Only,6,16896,6646,39.33
+Segment: Day-Only,7,10577,4357,41.19
+Segment: Hybrid,1,7734,4598,59.45
+Segment: Hybrid,2,7714,4458,57.79
+Segment: Hybrid,3,7657,4373,57.11
+Segment: Hybrid,4,7516,4372,58.17
+Segment: Hybrid,5,7183,4263,59.35
+Segment: Hybrid,6,6433,3720,57.83
+Segment: Hybrid,7,4605,2713,58.91
+Segment: Night-Only,1,1197,389,32.5
+Segment: Night-Only,2,1164,402,34.54
+Segment: Night-Only,3,1110,357,32.16
+Segment: Night-Only,4,1023,328,32.06
+Segment: Night-Only,5,908,287,31.61
+Segment: Night-Only,6,686,207,30.17
+Segment: Night-Only,7,416,152,36.54

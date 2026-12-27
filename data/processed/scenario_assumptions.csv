@@ -1,0 +1,19 @@
+scenario,lever,original_orders,adjustment_factor,source,evidence_type,case
+A. Current Operations,Delivery Fee,29343.0,1.0,"Actual historical 50/50 split (free_delivery=0, control=25)",Actual Observed,base
+B. Shorter Hours (00:00-02:00),Delivery Fee,21077.0,1.0,"Actual historical 50/50 split (free_delivery=0, control=25)",Actual Observed,base
+C1. Bengaluru Only,Delivery Fee,10070.0,1.0,"Actual historical 50/50 split (free_delivery=0, control=25)",Actual Observed,base
+C2. Mumbai Only,Delivery Fee,8973.0,1.0,"Actual historical 50/50 split (free_delivery=0, control=25)",Actual Observed,base
+C3. Bengaluru + Mumbai,Delivery Fee,19043.0,1.0,"Actual historical 50/50 split (free_delivery=0, control=25)",Actual Observed,base
+D1. Flat Delivery Fee INR 20,Flat Delivery Fee INR 20,29343.0,0.9306,RCT inverse lift on free_delivery arm; fee>25 elasticity=base,Experimentally Estimated (0->25),base
+D2. Flat Delivery Fee INR 25,Flat Delivery Fee INR 25,29343.0,0.9306,RCT inverse lift on free_delivery arm; fee>25 elasticity=base,Experimentally Estimated (0->25),base
+D3. Flat Delivery Fee INR 30,Flat Delivery Fee INR 30,29343.0,0.9119,RCT inverse lift on free_delivery arm; fee>25 elasticity=base,Experimental (0->25) + Scenario Assumption (>25),base
+D4. Flat Delivery Fee INR 35,Flat Delivery Fee INR 35,29343.0,0.8933,RCT inverse lift on free_delivery arm; fee>25 elasticity=base,Experimental (0->25) + Scenario Assumption (>25),base
+E1. MOV INR 500,Delivery Fee,29343.0,1.0,"Actual historical 50/50 split (free_delivery=0, control=25)",Actual Observed,base
+E1. MOV INR 500,MOV Threshold INR 500,29343.0,0.72,"Assumed order retention=72%, AOV uplift=+22% (no causal MOV data)",Scenario Assumption,base
+E2. MOV INR 550,Delivery Fee,29343.0,1.0,"Actual historical 50/50 split (free_delivery=0, control=25)",Actual Observed,base
+E2. MOV INR 550,MOV Threshold INR 550,29343.0,0.65,"Assumed order retention=65%, AOV uplift=+27% (no causal MOV data)",Scenario Assumption,base
+E3. MOV INR 600,Delivery Fee,29343.0,1.0,"Actual historical 50/50 split (free_delivery=0, control=25)",Actual Observed,base
+E3. MOV INR 600,MOV Threshold INR 600,29343.0,0.58,"Assumed order retention=58%, AOV uplift=+32% (no causal MOV data)",Scenario Assumption,base
+F1. Targeted Free Delivery (Hybrid),Targeted Free Delivery (Hybrid),29343.0,1.0499,Phase 4 RCT lift (+14.85%) applied to Hybrid; others pay INR 25.0,Experimentally Estimated,base
+F2. Targeted Free Delivery (Night Repeat),Targeted Free Delivery (Night Repeat),29343.0,1.0627,Phase 4 RCT lift (+14.85%) applied to Night Repeat; others pay INR 25.0,Experimentally Estimated,base
+"G. Combined Optimal (BLR+MUM, 00-02h, Fee INR 30)",Flat Delivery Fee INR 30,13761.0,0.9116,RCT inverse lift on free_delivery arm; fee>25 elasticity=base,Experimental (0->25) + Scenario Assumption (>25),base

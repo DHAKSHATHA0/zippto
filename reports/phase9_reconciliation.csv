@@ -1,0 +1,16 @@
+domain,metric,expected_or_recalculated,observed,source,diff,status
+Data,Raw order rows,340249.0,340249.0,orders.csv,0.0,PASSED
+Data,Extra duplicate rows removed,3702.0,3702.0,phase2_audit.json,0.0,PASSED
+Data,Unique test orders excluded,900.0,900.0,phase2_audit.json,0.0,PASSED
+Data,Refund rows extracted,10005.0,10005.0,phase2_audit.json,0.0,PASSED
+Data,Cleaned delivered orders,316981.0,316981.0,DuckDB analytical_orders,0.0,PASSED
+Data,Post-launch delivered orders,173726.0,173726.0,DuckDB analytical_orders,0.0,PASSED
+Data,Post-launch night orders,29343.0,29343.0,DuckDB analytical_orders,0.0,PASSED
+Data,Post-launch net GMV (INR),95121024.41,95121024.41,DuckDB analytical_orders,0.0,PASSED
+Finance,Night baseline orders,29343.0,29343.0,scenario_comparison.csv,0.0,PASSED
+Finance,Night net revenue contribution (INR),3253201.95,3253201.95,order_economics.csv,0.0,PASSED
+Finance,Night variable costs (INR),1907295.0,1907295.0,order_economics.csv,0.0,PASSED
+Finance,Night fixed store costs (INR),2060800.0,2060800.0,scenario_comparison.csv,0.0,PASSED
+Finance,Night contribution margin (INR),-714893.05,-714893.05,scenario_comparison.csv,0.0,PASSED
+Finance,Night CM per order (INR),-24.36,-24.36,scenario_comparison.csv,0.0,PASSED
+NightOps,Scenario G predicted orders,12544.5,12544.5,"BLR+MUM 00-02h: ctrl=6335, treat=7426",0.0,PASSED

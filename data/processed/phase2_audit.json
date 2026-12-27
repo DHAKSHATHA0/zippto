@@ -1,0 +1,96 @@
+{
+  "raw_orders_count": 340249,
+  "raw_test_rows_count": 917,
+  "timestamps": {
+    "total_rows": 340249,
+    "utc_rows": 102224,
+    "naive_ist_rows": 238025,
+    "null_normalized_timestamps": 0,
+    "min_ist": "2026-08-03 06:00:31+05:30",
+    "max_ist": "2026-11-23 05:03:47+05:30",
+    "utc_by_source_system": {
+      "('app', 'IST_NAIVE')": 238025,
+      "('legacy_pos', 'UTC')": 102224
+    }
+  },
+  "deduplication": {
+    "original_rows": 340249,
+    "duplicate_order_ids": 3702,
+    "rows_in_duplicate_groups": 7404,
+    "extra_duplicate_rows_removed": 3702,
+    "extra_duplicate_rows_removed_by_status": {
+      "DELIVERED": 3477,
+      "REFUNDED": 123,
+      "CANCELLED": 102
+    },
+    "test_rows_in_duplicate_groups": 34,
+    "extra_duplicate_test_rows_removed": 17,
+    "attribute_mismatch_groups": 0,
+    "final_rows": 336547
+  },
+  "cities": {
+    "total_rows": 336547,
+    "raw_distinct_cities": 13,
+    "canonical_distinct_cities": 4,
+    "transformed_rows": 101201,
+    "unknown_city_rows": 0,
+    "canonical_counts": {
+      "Bengaluru": 113751,
+      "Mumbai": 102988,
+      "Gurugram": 60264,
+      "Hyderabad": 59544
+    }
+  },
+  "test_orders": {
+    "input_rows": 336547,
+    "test_rows_excluded": 900,
+    "unique_test_order_ids": 900,
+    "test_rows_by_status": {
+      "DELIVERED": 870,
+      "CANCELLED": 30
+    },
+    "final_non_test_rows": 335647
+  },
+  "refunds": {
+    "total_refund_rows": 10005,
+    "valid_refund_rows": 10005,
+    "invalid_amount_refund_rows": 0,
+    "orphan_refund_rows": 0,
+    "test_linked_refund_rows": 0,
+    "unique_refunded_original_orders": 10005,
+    "total_refunded_gmv_inr": 3374553.45,
+    "remaining_order_rows": 325642
+  },
+  "foreign_keys": {
+    "orders_checked": 325642,
+    "missing_customer_fk": 0,
+    "missing_rider_fk": 0,
+    "missing_store_fk": 0,
+    "experiment_missing_customer_fk": 0,
+    "customer_missing_experiment_fk": 0,
+    "status": "PASSED"
+  },
+  "analytics": {
+    "cleaned_orders_input": 325642,
+    "cancelled_orders_excluded_from_analytical": 8661,
+    "analytical_delivered_orders": 316981,
+    "since_launch_orders": 173726,
+    "pre_launch_orders": 143255,
+    "night_orders_since_launch": 29343,
+    "day_orders_since_launch": 144383,
+    "gross_gmv_inr": 179631206.2,
+    "refunded_gmv_inr": 3374553.45,
+    "net_gmv_inr": 176256652.75
+  },
+  "reconciliation": {
+    "pandas_rows": 316981,
+    "duckdb_rows": 316981,
+    "pandas_gross_gmv": 179631206.2,
+    "duckdb_gross_gmv": 179631206.2,
+    "pandas_refunded_gmv": 3374553.45,
+    "duckdb_refunded_gmv": 3374553.45,
+    "pandas_net_gmv": 176256652.75,
+    "duckdb_net_gmv": 176256652.75,
+    "status": "PASSED"
+  }
+}

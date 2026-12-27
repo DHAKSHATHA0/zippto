@@ -1,0 +1,5 @@
+model,train_days,test_days,mae,rmse,mape_pct,bias,residual_std,selected_best
+Moving Average (14d DoW),42,14,14.0,18.55,2.82,5.0,18.53,True
+Exponential Smoothing (Holt-Winters),42,14,15.49,20.27,3.12,1.36,20.99,False
+XGBoost (Recursive Lag),42,14,15.7,20.88,3.18,10.22,18.9,False
+Prophet-Style Fourier GAM,42,14,23.09,26.56,4.52,-17.88,20.37,False

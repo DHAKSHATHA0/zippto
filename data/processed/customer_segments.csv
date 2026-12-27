@@ -1,0 +1,4 @@
+segment,customers,avg_total_orders,avg_night_orders,avg_day_orders,avg_aov,avg_net_gmv_inr,total_net_gmv_inr,avg_variable_cm_inr,total_variable_cm_inr,avg_contribution_margin_inr,total_contribution_margin_inr
+Day-Only,28612,3.97,0.0,3.97,575.43,2242.54,64163630.11,376.68,10777699.86,376.68,10777699.86
+Hybrid,7740,7.26,3.27,3.98,526.86,3762.2,29119398.11,528.15,4087874.08,298.52,2310519.41
+Night-Only,1228,3.27,3.27,0.0,468.69,1496.74,1837996.19,146.43,179814.62,-84.39,-103630.17

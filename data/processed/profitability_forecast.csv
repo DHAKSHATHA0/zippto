@@ -1,0 +1,5 @@
+scenario,forecast_horizon_days,active_night_stores,predicted_night_orders,expected_net_revenue_inr,expected_rider_cost_inr,expected_packaging_cost_inr,expected_store_cost_inr,expected_contribution_margin_inr,expected_cm_per_order_inr,breakeven_orders_per_store_night
+Baseline Forecast (Current Ops),28,16,14210.0,1575435.36,824180.0,99470.0,1030400.0,-378614.64,-26.64,50.14
+Scenario: Flat INR 30 Delivery Fee,28,16,14210.0,1837215.97,824180.0,99470.0,1030400.0,-116834.03,-8.22,35.78
+Scenario: MOV INR 600 Target AOV,28,16,14210.0,1965972.85,824180.0,99470.0,1030400.0,11922.85,0.84,31.36
+Scenario: Bengaluru + Mumbai Only (8 Stores),28,8,9222.0,1022424.96,534875.77,64553.97,515200.0,-92204.79,-10.0,50.14

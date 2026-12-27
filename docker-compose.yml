@@ -1,0 +1,71 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: zippto_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-zippto}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-zippto_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-zippto_saas}
+    ports:
+      - "5432:5432"
+    volumes:
+      - zippto_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-zippto} -d ${POSTGRES_DB:-zippto_saas}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    container_name: zippto_backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-zippto}:${POSTGRES_PASSWORD:-zippto_dev_password}@postgres:5432/${POSTGRES_DB:-zippto_saas}
+      STORAGE_ROOT: /app/storage/tenant_data
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./storage:/app/storage
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/ready').read()"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.frontend
+    container_name: zippto_frontend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-zippto}:${POSTGRES_PASSWORD:-zippto_dev_password}@postgres:5432/${POSTGRES_DB:-zippto_saas}
+      STORAGE_ROOT: /app/storage/tenant_data
+    ports:
+      - "8501:8501"
+    depends_on:
+      backend:
+        condition: service_healthy
+    volumes:
+      - ./storage:/app/storage
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health').read()"]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  zippto_pgdata:

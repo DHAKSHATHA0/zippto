@@ -1,0 +1,543 @@
+{
+  "profiles": {
+    "orders": {
+      "dataset": "orders.csv",
+      "row_count": 340249,
+      "column_count": 15,
+      "exact_duplicate_rows": 1133,
+      "columns": [
+        {
+          "name": "order_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 336547,
+          "sample_values": [
+            "O0070731",
+            "O0281663",
+            "O0129039"
+          ]
+        },
+        {
+          "name": "customer_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 40403,
+          "sample_values": [
+            "C035633",
+            "C000552",
+            "C001505"
+          ]
+        },
+        {
+          "name": "store_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 28,
+          "sample_values": [
+            "SGUR06",
+            "SMUM04",
+            "SBEN04"
+          ]
+        },
+        {
+          "name": "rider_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 240,
+          "sample_values": [
+            "RGUR039",
+            "RMUM037",
+            "RBEN045"
+          ]
+        },
+        {
+          "name": "city",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 13,
+          "sample_values": [
+            "Gurugram",
+            "mumbai",
+            "Bengaluru"
+          ]
+        },
+        {
+          "name": "created_at",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 333070,
+          "sample_values": [
+            "2026-08-24T13:17:47Z",
+            "2026-11-10 18:02:19",
+            "2026-09-22 07:25:16"
+          ]
+        },
+        {
+          "name": "source_system",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 2,
+          "sample_values": [
+            "legacy_pos",
+            "app",
+            "app"
+          ]
+        },
+        {
+          "name": "status",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 3,
+          "sample_values": [
+            "DELIVERED",
+            "DELIVERED",
+            "DELIVERED"
+          ]
+        },
+        {
+          "name": "gmv",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 105242,
+          "sample_values": [
+            "675.72",
+            "491.49",
+            "953.03"
+          ],
+          "min": -3166.67,
+          "max": 4088.4,
+          "mean": 538.1031
+        },
+        {
+          "name": "discount",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 5120,
+          "sample_values": [
+            "0.0",
+            "0.0",
+            "0.0"
+          ],
+          "min": 0.0,
+          "max": 75.0,
+          "mean": 11.3471
+        },
+        {
+          "name": "delivery_fee",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 3,
+          "sample_values": [
+            "15.0",
+            "15.0",
+            "15.0"
+          ],
+          "min": 0.0,
+          "max": 25.0,
+          "mean": 14.2397
+        },
+        {
+          "name": "promo_code",
+          "dtype": "str",
+          "null_count": 280899,
+          "null_pct": 82.5569,
+          "nunique": 2,
+          "sample_values": [
+            "SAVE15",
+            "SAVE15",
+            "SAVE15"
+          ]
+        },
+        {
+          "name": "promised_minutes",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 2,
+          "sample_values": [
+            "10",
+            "10",
+            "10"
+          ],
+          "min": 10.0,
+          "max": 15.0,
+          "mean": 10.476
+        },
+        {
+          "name": "delivered_minutes",
+          "dtype": "float64",
+          "null_count": 18921,
+          "null_pct": 5.5609,
+          "nunique": 24,
+          "sample_values": [
+            "13.0",
+            "9.0",
+            "10.0"
+          ],
+          "min": 4.0,
+          "max": 27.0,
+          "mean": 9.436
+        },
+        {
+          "name": "is_test",
+          "dtype": "bool",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 2,
+          "sample_values": [
+            "False",
+            "False",
+            "False"
+          ]
+        }
+      ]
+    },
+    "customers": {
+      "dataset": "customers.csv",
+      "row_count": 42000,
+      "column_count": 3,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "customer_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 42000,
+          "sample_values": [
+            "C000000",
+            "C000001",
+            "C000002"
+          ]
+        },
+        {
+          "name": "city",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 4,
+          "sample_values": [
+            "Bengaluru",
+            "Mumbai",
+            "Mumbai"
+          ]
+        },
+        {
+          "name": "signup_date",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 400,
+          "sample_values": [
+            "2026-04-28",
+            "2026-02-14",
+            "2026-07-30"
+          ]
+        }
+      ]
+    },
+    "riders": {
+      "dataset": "riders.csv",
+      "row_count": 240,
+      "column_count": 2,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "rider_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 240,
+          "sample_values": [
+            "RBEN000",
+            "RBEN001",
+            "RBEN002"
+          ]
+        },
+        {
+          "name": "city",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 4,
+          "sample_values": [
+            "Bengaluru",
+            "Bengaluru",
+            "Bengaluru"
+          ]
+        }
+      ]
+    },
+    "stores": {
+      "dataset": "stores.csv",
+      "row_count": 28,
+      "column_count": 3,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "store_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 28,
+          "sample_values": [
+            "SBEN00",
+            "SBEN01",
+            "SBEN02"
+          ]
+        },
+        {
+          "name": "city",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 4,
+          "sample_values": [
+            "Bengaluru",
+            "Bengaluru",
+            "Bengaluru"
+          ]
+        },
+        {
+          "name": "night_enabled",
+          "dtype": "bool",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 2,
+          "sample_values": [
+            "True",
+            "True",
+            "True"
+          ]
+        }
+      ]
+    },
+    "experiment_assignment": {
+      "dataset": "experiment_assignment.csv",
+      "row_count": 42000,
+      "column_count": 3,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "customer_id",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 42000,
+          "sample_values": [
+            "C000000",
+            "C000001",
+            "C000002"
+          ]
+        },
+        {
+          "name": "experiment_group",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 2,
+          "sample_values": [
+            "control",
+            "free_delivery",
+            "free_delivery"
+          ]
+        },
+        {
+          "name": "assigned_at",
+          "dtype": "str",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 1,
+          "sample_values": [
+            "2026-09-28",
+            "2026-09-28",
+            "2026-09-28"
+          ]
+        }
+      ]
+    },
+    "cost_rider_by_hour": {
+      "dataset": "cost_rider_by_hour.csv",
+      "row_count": 24,
+      "column_count": 2,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "name": "hour",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 24,
+          "sample_values": [
+            "0",
+            "1",
+            "2"
+          ],
+          "min": 0.0,
+          "max": 23.0,
+          "mean": 11.5
+        },
+        {
+          "name": "rider_cost_per_order",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "nunique": 3,
+          "sample_values": [
+            "58.0",
+            "58.0",
+            "58.0"
+          ],
+          "min": 34.0,
+          "max": 58.0,
+          "mean": 39.3333
+        }
+      ]
+    }
+  },
+  "anomalies": {
+    "duplicate_order_id_rows": 7404,
+    "unique_order_ids_with_duplicates": 3702,
+    "extra_duplicate_order_id_rows": 3702,
+    "duplicate_order_ids_with_attribute_mismatch": 0,
+    "duplicate_source_systems": {
+      "app": 5237,
+      "legacy_pos": 2167
+    },
+    "duplicate_ids_cross_source_system": 1547,
+    "duplicate_ids_same_source_system": 2155,
+    "orders_city_values": {
+      "Bengaluru": 80300,
+      "Mumbai": 72839,
+      "Gurugram": 42640,
+      "Hyderabad": 42111,
+      "Bombay": 15687,
+      "mumbai": 15577,
+      "bengaluru ": 11624,
+      "Bangalore": 11578,
+      "BLR": 11501,
+      "Gurgaon": 9228,
+      "gurugram": 9088,
+      "hyderabad ": 9041,
+      "Hyd": 9035
+    },
+    "customers_city_values": {
+      "Bengaluru": 14374,
+      "Mumbai": 12641,
+      "Gurugram": 7527,
+      "Hyderabad": 7458
+    },
+    "stores_city_values": {
+      "Bengaluru": 7,
+      "Mumbai": 7,
+      "Gurugram": 7,
+      "Hyderabad": 7
+    },
+    "riders_city_values": {
+      "Bengaluru": 60,
+      "Mumbai": 60,
+      "Gurugram": 60,
+      "Hyderabad": 60
+    },
+    "source_system_counts": {
+      "app": 238025,
+      "legacy_pos": 102224
+    },
+    "created_at_ends_with_Z": 102224,
+    "created_at_contains_plus00": 0,
+    "created_at_utc_by_source": {
+      "('app', False)": 238025,
+      "('legacy_pos', True)": 102224
+    },
+    "timestamp_samples": {
+      "legacy_pos": [
+        "2026-08-24T13:17:47Z",
+        "2026-11-18T16:38:54Z",
+        "2026-10-21T12:39:11Z",
+        "2026-11-19T03:49:39Z",
+        "2026-10-11T09:56:18Z"
+      ],
+      "app": [
+        "2026-11-10 18:02:19",
+        "2026-09-22 07:25:16",
+        "2026-08-04 12:01:43",
+        "2026-08-09 14:55:58",
+        "2026-09-22 22:56:50"
+      ]
+    },
+    "status_counts": {
+      "DELIVERED": 321328,
+      "REFUNDED": 10128,
+      "CANCELLED": 8793
+    },
+    "is_test_counts": {
+      "false": 339332,
+      "true": 917
+    },
+    "refund_rows_count": 10128,
+    "refund_ids_ending_in_R": 10128,
+    "refunds_matching_original_order": 10128,
+    "refunds_orphan_count": 0,
+    "refund_gmv_min_max": [
+      -3166.67,
+      -24.55
+    ],
+    "refund_is_test_counts": {
+      "false": 10128
+    },
+    "non_refund_nonpositive_gmv": 0,
+    "orders_missing_customer_fk": 917,
+    "orders_missing_store_fk": 0,
+    "orders_missing_rider_fk": 0,
+    "promo_code_counts": {
+      "NaN": 280899,
+      "SAVE15": 53726,
+      "NIGHT15": 5624
+    },
+    "promised_minutes_counts": {
+      "10": 307854,
+      "15": 32395
+    },
+    "delivered_minutes_nulls_by_status": {
+      "CANCELLED": 8793,
+      "DELIVERED": 0,
+      "REFUNDED": 10128
+    },
+    "delivered_minutes_min_max": [
+      4.0,
+      27.0
+    ]
+  },
+  "experiment_checks": {
+    "experiment_groups": {
+      "free_delivery": 21098,
+      "control": 20902
+    },
+    "assigned_at_values": {
+      "2026-09-28": 42000
+    },
+    "customers_in_experiment": 42000,
+    "experiment_missing_customer": 0,
+    "customer_signup_min_max": [
+      "2025-06-30",
+      "2026-08-03"
+    ]
+  },
+  "cost_sheet": {
+    "gross_margin_on_goods": 0.22,
+    "packaging_cost_per_order": 7.0,
+    "night_store_cost_per_store_per_night_inr": 2300.0,
+    "notes": "Net revenue = 22% of (GMV - discount) + delivery fee. Night store cost applies to night-enabled stores for every night (00:00-04:00 IST) since launch, spread over that store-night's orders."
+  }
+}

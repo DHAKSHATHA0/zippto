@@ -1,0 +1,181 @@
+cohort_week,week_offset,active_customers,cohort_size,retention_pct,cohort_type
+9,0,15598,15598,100.0,All Customers
+9,1,7307,15598,46.85,All Customers
+9,2,7309,15598,46.86,All Customers
+9,3,7183,15598,46.05,All Customers
+9,4,7248,15598,46.47,All Customers
+9,5,7324,15598,46.95,All Customers
+9,6,7114,15598,45.61,All Customers
+9,7,7222,15598,46.3,All Customers
+10,0,8417,8417,100.0,All Customers
+10,1,3514,8417,41.75,All Customers
+10,2,3434,8417,40.8,All Customers
+10,3,3317,8417,39.41,All Customers
+10,4,3415,8417,40.57,All Customers
+10,5,3427,8417,40.72,All Customers
+10,6,3459,8417,41.1,All Customers
+11,0,4871,4871,100.0,All Customers
+11,1,1787,4871,36.69,All Customers
+11,2,1750,4871,35.93,All Customers
+11,3,1783,4871,36.6,All Customers
+11,4,1819,4871,37.34,All Customers
+11,5,1740,4871,35.72,All Customers
+12,0,3134,3134,100.0,All Customers
+12,1,1044,3134,33.31,All Customers
+12,2,1014,3134,32.35,All Customers
+12,3,1021,3134,32.58,All Customers
+12,4,965,3134,30.79,All Customers
+13,0,2048,2048,100.0,All Customers
+13,1,605,2048,29.54,All Customers
+13,2,589,2048,28.76,All Customers
+13,3,586,2048,28.61,All Customers
+14,0,1535,1535,100.0,All Customers
+14,1,388,1535,25.28,All Customers
+14,2,421,1535,27.43,All Customers
+15,0,1101,1101,100.0,All Customers
+15,1,252,1101,22.89,All Customers
+16,0,876,876,100.0,All Customers
+9,0,3191,3191,100.0,Night Orders Only
+9,1,1086,3191,34.03,Night Orders Only
+9,2,1059,3191,33.19,Night Orders Only
+9,3,1016,3191,31.84,Night Orders Only
+9,4,1007,3191,31.56,Night Orders Only
+9,5,1030,3191,32.28,Night Orders Only
+9,6,1006,3191,31.53,Night Orders Only
+9,7,1015,3191,31.81,Night Orders Only
+10,0,2042,2042,100.0,Night Orders Only
+10,1,647,2042,31.68,Night Orders Only
+10,2,669,2042,32.76,Night Orders Only
+10,3,642,2042,31.44,Night Orders Only
+10,4,678,2042,33.2,Night Orders Only
+10,5,620,2042,30.36,Night Orders Only
+10,6,667,2042,32.66,Night Orders Only
+11,0,1393,1393,100.0,Night Orders Only
+11,1,434,1393,31.16,Night Orders Only
+11,2,421,1393,30.22,Night Orders Only
+11,3,456,1393,32.74,Night Orders Only
+11,4,410,1393,29.43,Night Orders Only
+11,5,445,1393,31.95,Night Orders Only
+12,0,870,870,100.0,Night Orders Only
+12,1,289,870,33.22,Night Orders Only
+12,2,274,870,31.49,Night Orders Only
+12,3,280,870,32.18,Night Orders Only
+12,4,264,870,30.34,Night Orders Only
+13,0,602,602,100.0,Night Orders Only
+13,1,187,602,31.06,Night Orders Only
+13,2,194,602,32.23,Night Orders Only
+13,3,188,602,31.23,Night Orders Only
+14,0,406,406,100.0,Night Orders Only
+14,1,133,406,32.76,Night Orders Only
+14,2,111,406,27.34,Night Orders Only
+15,0,289,289,100.0,Night Orders Only
+15,1,94,289,32.53,Night Orders Only
+16,0,175,175,100.0,Night Orders Only
+9,0,4605,4605,100.0,Segment: Hybrid
+9,1,2799,4605,60.78,Segment: Hybrid
+9,2,2705,4605,58.74,Segment: Hybrid
+9,3,2688,4605,58.37,Segment: Hybrid
+9,4,2728,4605,59.24,Segment: Hybrid
+9,5,2804,4605,60.89,Segment: Hybrid
+9,6,2680,4605,58.2,Segment: Hybrid
+9,7,2713,4605,58.91,Segment: Hybrid
+10,0,1828,1828,100.0,Segment: Hybrid
+10,1,1057,1828,57.82,Segment: Hybrid
+10,2,1038,1828,56.78,Segment: Hybrid
+10,3,1005,1828,54.98,Segment: Hybrid
+10,4,1046,1828,57.22,Segment: Hybrid
+10,5,1044,1828,57.11,Segment: Hybrid
+10,6,1040,1828,56.89,Segment: Hybrid
+11,0,750,750,100.0,Segment: Hybrid
+11,1,410,750,54.67,Segment: Hybrid
+11,2,401,750,53.47,Segment: Hybrid
+11,3,412,750,54.93,Segment: Hybrid
+11,4,416,750,55.47,Segment: Hybrid
+11,5,415,750,55.33,Segment: Hybrid
+12,0,333,333,100.0,Segment: Hybrid
+12,1,202,333,60.66,Segment: Hybrid
+12,2,187,333,56.16,Segment: Hybrid
+12,3,187,333,56.16,Segment: Hybrid
+12,4,182,333,54.65,Segment: Hybrid
+13,0,141,141,100.0,Segment: Hybrid
+13,1,80,141,56.74,Segment: Hybrid
+13,2,87,141,61.7,Segment: Hybrid
+13,3,81,141,57.45,Segment: Hybrid
+14,0,57,57,100.0,Segment: Hybrid
+14,1,36,57,63.16,Segment: Hybrid
+14,2,40,57,70.18,Segment: Hybrid
+15,0,20,20,100.0,Segment: Hybrid
+15,1,14,20,70.0,Segment: Hybrid
+16,0,6,6,100.0,Segment: Hybrid
+9,0,10577,10577,100.0,Segment: Day-Only
+9,1,4365,10577,41.27,Segment: Day-Only
+9,2,4444,10577,42.02,Segment: Day-Only
+9,3,4365,10577,41.27,Segment: Day-Only
+9,4,4394,10577,41.54,Segment: Day-Only
+9,5,4396,10577,41.56,Segment: Day-Only
+9,6,4309,10577,40.74,Segment: Day-Only
+9,7,4357,10577,41.19,Segment: Day-Only
+10,0,6319,6319,100.0,Segment: Day-Only
+10,1,2378,6319,37.63,Segment: Day-Only
+10,2,2298,6319,36.37,Segment: Day-Only
+10,3,2222,6319,35.16,Segment: Day-Only
+10,4,2275,6319,36.0,Segment: Day-Only
+10,5,2298,6319,36.37,Segment: Day-Only
+10,6,2337,6319,36.98,Segment: Day-Only
+11,0,3899,3899,100.0,Segment: Day-Only
+11,1,1320,3899,33.85,Segment: Day-Only
+11,2,1284,3899,32.93,Segment: Day-Only
+11,3,1293,3899,33.16,Segment: Day-Only
+11,4,1331,3899,34.14,Segment: Day-Only
+11,5,1247,3899,31.98,Segment: Day-Only
+12,0,2686,2686,100.0,Segment: Day-Only
+12,1,804,2686,29.93,Segment: Day-Only
+12,2,791,2686,29.45,Segment: Day-Only
+12,3,801,2686,29.82,Segment: Day-Only
+12,4,747,2686,27.81,Segment: Day-Only
+13,0,1820,1820,100.0,Segment: Day-Only
+13,1,495,1820,27.2,Segment: Day-Only
+13,2,473,1820,25.99,Segment: Day-Only
+13,3,479,1820,26.32,Segment: Day-Only
+14,0,1424,1424,100.0,Segment: Day-Only
+14,1,326,1424,22.89,Segment: Day-Only
+14,2,367,1424,25.77,Segment: Day-Only
+15,0,1048,1048,100.0,Segment: Day-Only
+15,1,222,1048,21.18,Segment: Day-Only
+16,0,839,839,100.0,Segment: Day-Only
+9,0,416,416,100.0,Segment: Night-Only
+9,1,143,416,34.38,Segment: Night-Only
+9,2,160,416,38.46,Segment: Night-Only
+9,3,130,416,31.25,Segment: Night-Only
+9,4,126,416,30.29,Segment: Night-Only
+9,5,124,416,29.81,Segment: Night-Only
+9,6,125,416,30.05,Segment: Night-Only
+9,7,152,416,36.54,Segment: Night-Only
+10,0,270,270,100.0,Segment: Night-Only
+10,1,79,270,29.26,Segment: Night-Only
+10,2,98,270,36.3,Segment: Night-Only
+10,3,90,270,33.33,Segment: Night-Only
+10,4,94,270,34.81,Segment: Night-Only
+10,5,85,270,31.48,Segment: Night-Only
+10,6,82,270,30.37,Segment: Night-Only
+11,0,222,222,100.0,Segment: Night-Only
+11,1,57,222,25.68,Segment: Night-Only
+11,2,65,222,29.28,Segment: Night-Only
+11,3,78,222,35.14,Segment: Night-Only
+11,4,72,222,32.43,Segment: Night-Only
+11,5,78,222,35.14,Segment: Night-Only
+12,0,115,115,100.0,Segment: Night-Only
+12,1,38,115,33.04,Segment: Night-Only
+12,2,36,115,31.3,Segment: Night-Only
+12,3,33,115,28.7,Segment: Night-Only
+12,4,36,115,31.3,Segment: Night-Only
+13,0,87,87,100.0,Segment: Night-Only
+13,1,30,87,34.48,Segment: Night-Only
+13,2,29,87,33.33,Segment: Night-Only
+13,3,26,87,29.89,Segment: Night-Only
+14,0,54,54,100.0,Segment: Night-Only
+14,1,26,54,48.15,Segment: Night-Only
+14,2,14,54,25.93,Segment: Night-Only
+15,0,33,33,100.0,Segment: Night-Only
+15,1,16,33,48.48,Segment: Night-Only
+16,0,31,31,100.0,Segment: Night-Only

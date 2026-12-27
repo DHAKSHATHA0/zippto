@@ -1,0 +1,16 @@
+scenario,store_nights,orders_per_store_night,var_cm_per_order_inr,effective_store_night_cost_inr,breakeven_orders_per_store_night,breakeven_gap_orders_per_store_night,is_profitable
+A. Current Operations,896.0,32.75,45.87,2300.0,50.14,-17.39,False
+B. Shorter Hours (00:00-02:00),896.0,23.52,45.8,1150.0,25.11,-1.59,False
+C1. Bengaluru Only,224.0,44.96,46.47,2300.0,49.49,-4.54,False
+C2. Mumbai Only,224.0,40.06,45.08,2300.0,51.02,-10.96,False
+C3. Bengaluru + Mumbai,448.0,42.51,45.81,2300.0,50.2,-7.7,False
+D1. Flat Delivery Fee INR 20,896.0,30.47,54.28,2300.0,42.37,-11.9,False
+D2. Flat Delivery Fee INR 25,896.0,30.47,59.28,2300.0,38.8,-8.32,False
+D3. Flat Delivery Fee INR 30,896.0,29.87,64.28,2300.0,35.78,-5.92,False
+D4. Flat Delivery Fee INR 35,896.0,29.26,69.28,2300.0,33.2,-3.94,False
+E1. MOV INR 500,896.0,23.58,68.24,2300.0,33.71,-10.13,False
+E2. MOV INR 550,896.0,21.29,73.32,2300.0,31.37,-10.08,False
+E3. MOV INR 600,896.0,18.99,78.4,2300.0,29.34,-10.34,False
+F1. Targeted Free Delivery (Hybrid),896.0,34.38,37.33,2300.0,61.62,-27.23,False
+F2. Targeted Free Delivery (Night Repeat),896.0,34.8,35.26,2300.0,65.23,-30.43,False
+"G. Combined Optimal (BLR+MUM, 00-02h, Fee INR 30)",448.0,28.0,64.22,1150.0,17.91,10.09,True
